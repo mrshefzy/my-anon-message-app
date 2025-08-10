@@ -1,0 +1,5 @@
+<h1>Send an anonymous message to <%= username %></h1>
+<form action="/m/<%= username %>" method="POST">
+    <textarea name="message" placeholder="Write your message..."></textarea>
+    <button type="submit">Send</button>
+</form>

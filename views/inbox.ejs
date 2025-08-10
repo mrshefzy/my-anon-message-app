@@ -1,0 +1,11 @@
+<h1>Inbox for <%= user.username %></h1>
+<h3>Share this link: <%= fullUrl %>/m/<%= user.username %></h3>
+<hr>
+<h2>Messages:</h2>
+<% if(messages.length > 0) { %>
+    <% messages.forEach(msg => { %>
+        <p><%= msg.content %></p>
+    <% }) %>
+<% } else { %>
+    <p>No messages yet.</p>
+<% } %>
